@@ -4,6 +4,8 @@ A native [Omarchy](https://omarchy.org) shell (Quickshell / QML) bar widget and 
 
 At a glance on your top bar, know whether your local GPU server is ready for API calls, which model is currently loaded in VRAM, and load or unload individual models in one click.
 
+![omarchy-llama-swap showcase](assets/social-preview.png)
+
 | Ready (idle, 0 models loaded) | Active (model loaded in VRAM) |
 | :---: | :---: |
 | ![Bar ready state](assets/bar-ready.png) | ![Bar active state](assets/bar-active.png) |
