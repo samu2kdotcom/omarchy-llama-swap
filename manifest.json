@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "samu2kdotcom.llama-swap",
+  "name": "llama-swap",
+  "version": "1.0.0",
+  "author": "Samuel Muñoz Ortega (samu2kdotcom)",
+  "description": "Status bar indicator and popup control panel for llama-swap local AI inference servers (LLMs, TTS, STT, VRAM, 1-click load/unload)",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "llama-swap",
+    "description": "Traffic-light status, live VRAM meter, and 1-click model load/unload for llama-swap",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

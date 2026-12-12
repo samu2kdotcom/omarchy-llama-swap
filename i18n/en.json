@@ -1,0 +1,32 @@
+{
+  "title": "llama-swap",
+  "status.ready": "Ready",
+  "status.active": "Active: %1",
+  "status.starting": "Loading: %1",
+  "status.offline": "Offline",
+  "bar.ready": "OK",
+  "bar.offline": "OFF",
+  "tooltip.ready": "llama-swap ready · %1 · %2 GB VRAM free · %3 models",
+  "tooltip.active": "llama-swap active (%1) · %2 GB VRAM free",
+  "tooltip.offline": "llama-swap offline · not responding",
+  "summary.models": {
+    "one": "%1 model",
+    "other": "%1 models"
+  },
+  "vram.line": "VRAM %1 / %2 GB (%3 GB free)",
+  "vram.unavailable": "GPU VRAM telemetry unavailable",
+  "section.llm": "LLMs",
+  "section.tts": "Voice (TTS)",
+  "section.stt": "Transcription (STT)",
+  "section.image": "Image Generation",
+  "section.embed": "Embeddings",
+  "model.load": "Load",
+  "model.unload": "Unload",
+  "model.loading": "Loading…",
+  "empty.models": "No models reported by llama-swap",
+  "action.unloadAll": "Unload all",
+  "action.ui": "Open UI",
+  "action.auto.on": "Auto 10s",
+  "action.auto.off": "Manual",
+  "footer.hint": "Left click: toggle panel · Right click: refresh"
+}

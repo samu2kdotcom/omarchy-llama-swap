@@ -1,0 +1,32 @@
+{
+  "title": "llama-swap",
+  "status.ready": "Listo",
+  "status.active": "Activo: %1",
+  "status.starting": "Cargando: %1",
+  "status.offline": "Desconectado",
+  "bar.ready": "OK",
+  "bar.offline": "OFF",
+  "tooltip.ready": "llama-swap listo · %1 · %2 GB VRAM libres · %3 modelos",
+  "tooltip.active": "llama-swap activo (%1) · %2 GB VRAM libres",
+  "tooltip.offline": "llama-swap desconectado · no responde",
+  "summary.models": {
+    "one": "%1 modelo",
+    "other": "%1 modelos"
+  },
+  "vram.line": "VRAM %1 / %2 GB (%3 GB libres)",
+  "vram.unavailable": "Telemetría VRAM no disponible",
+  "section.llm": "LLMs",
+  "section.tts": "Voz (TTS)",
+  "section.stt": "Transcripción (STT)",
+  "section.image": "Imágenes",
+  "section.embed": "Embeddings",
+  "model.load": "Cargar",
+  "model.unload": "Descargar",
+  "model.loading": "Cargando…",
+  "empty.models": "llama-swap no reporta modelos",
+  "action.unloadAll": "Liberar todo",
+  "action.ui": "Abrir UI",
+  "action.auto.on": "Auto 10s",
+  "action.auto.off": "Manual",
+  "footer.hint": "Clic izq.: panel · Clic der.: actualizar"
+}
